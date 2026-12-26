@@ -120,9 +120,18 @@ target_include_directories(ktodo PRIVATE
     ${CMAKE_CURRENT_BINARY_DIR}
 )
 
+# Qt scans QML imports so that a static Qt can link the plugins they need. With
+# a shared Qt they are loaded at runtime, and the scan only produces a warning
+# for every Kirigami plugin.
+set(ktodo_import_scan "")
+if(QT6_IS_SHARED_LIBS_BUILD)
+    set(ktodo_import_scan NO_IMPORT_SCAN)
+endif()
+
 qt_add_qml_module(ktodo
     URI io.github.timpalpant.ktodo
     VERSION 1.0
+    ${ktodo_import_scan}
     QML_FILES
         qml/Main.qml
         qml/pages/LoadingPage.qml
