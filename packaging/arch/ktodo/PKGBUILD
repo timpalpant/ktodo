@@ -3,12 +3,15 @@
 pkgname=ktodo
 pkgver=1.4.2
 pkgrel=1
-pkgdesc='Native Todoist client for KDE Plasma, built with Kirigami'
+pkgdesc='Native Todoist client built with Qt 6 and Kirigami'
 arch=('x86_64' 'aarch64')
 url='https://github.com/timpalpant/ktodo'
 license=('GPL-3.0-or-later')
 
 depends=(
+  'glibc'
+  'libgcc'
+  'libstdc++'
   'qt6-base'
   'qt6-declarative'
   'qt6-networkauth'
