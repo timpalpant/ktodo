@@ -3,7 +3,7 @@
 # Five artifacts are published, plus a checksum for each:
 #   1. ktodo-X.Y.Z.tar.gz         source bundle (pinned by the release PKGBUILD)
 #   2. ktodo-X.Y.Z-*.pkg.tar.zst  Arch package, built with the release PKGBUILD
-#   3. ktodo.flatpak              single-file Flatpak bundle
+#   3. ktodo-<arch>.flatpak       single-file Flatpak bundle, per architecture
 #   4. ktodo_*.deb                 Debian package
 #   5. ktodo-*.rpm                 RPM package
 #

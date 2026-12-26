@@ -40,11 +40,12 @@ A native Todoist client for KDE Plasma, built with Kirigami and Qt Quick.
 
 ### Flatpak
 
-Download `ktodo.flatpak` from the
+Download `ktodo-x86_64.flatpak` or `ktodo-aarch64.flatpak` (to match your
+machine) from the
 [latest release](https://github.com/timpalpant/ktodo/releases), then:
 
 ```sh
-flatpak install --user ktodo.flatpak
+flatpak install --user ktodo-<architecture>.flatpak
 flatpak run io.github.timpalpant.ktodo
 ```
 
